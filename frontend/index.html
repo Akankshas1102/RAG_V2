@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>RAG Bot </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Ask the RAG Bot </h1>
+            <button id="toggle-theme">🌙</button>
+        </div>
+
+        <div class="chat-box" id="chat-box">
+            <!-- Messages will appear here -->
+        </div>
+
+        <form id="query-form">
+            <input type="text" id="user-query" placeholder="Type your question..." required />
+            <button type="submit">Send</button>
+        </form>
+
+        <div class="spinner" id="spinner" hidden></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
